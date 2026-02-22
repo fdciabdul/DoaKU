@@ -1,0 +1,123 @@
+// ===================================
+// DESIGN TOKENS - Ruqyah Mandiri
+// Colors use CSS custom properties for theme switching
+// ===================================
+
+// --- Color Palette (CSS Custom Properties) ---
+$color-primary-900: var(--c-p-900);
+$color-primary-800: var(--c-p-800);
+$color-primary-700: var(--c-p-700);
+$color-primary-600: var(--c-p-600);
+$color-primary-500: var(--c-p-500);
+$color-primary-400: var(--c-p-400);
+$color-primary-300: var(--c-p-300);
+$color-primary-200: var(--c-p-200);
+$color-primary-100: var(--c-p-100);
+
+// Accent: Gold
+$color-accent-700: var(--c-a-700);
+$color-accent-600: var(--c-a-600);
+$color-accent-500: var(--c-a-500);
+$color-accent-400: var(--c-a-400);
+$color-accent-300: var(--c-a-300);
+$color-accent-200: var(--c-a-200);
+$color-accent-100: var(--c-a-100);
+
+// Neutral (warm stone)
+$color-neutral-900: var(--c-n-900);
+$color-neutral-800: var(--c-n-800);
+$color-neutral-700: var(--c-n-700);
+$color-neutral-600: var(--c-n-600);
+$color-neutral-500: var(--c-n-500);
+$color-neutral-400: var(--c-n-400);
+$color-neutral-300: var(--c-n-300);
+$color-neutral-200: var(--c-n-200);
+$color-neutral-100: var(--c-n-100);
+$color-neutral-50:  var(--c-n-50);
+
+// Semantic
+$color-success: var(--c-success);
+$color-warning: var(--c-warning);
+$color-error:   var(--c-error);
+$color-info:    var(--c-info);
+
+// Background
+$color-bg-primary: var(--c-bg);
+$color-bg-card:    var(--c-bg-card);
+$color-bg-overlay: var(--c-bg-overlay);
+
+// Text
+$color-text-primary:    var(--c-text);
+$color-text-secondary:  var(--c-text-2);
+$color-text-arabic:     var(--c-text-ar);
+$color-text-on-primary: var(--c-text-on);
+$color-text-accent:     var(--c-text-accent);
+
+// --- Typography ---
+$font-family-arabic: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+$font-family-latin:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+$font-size-xs:   0.75rem;
+$font-size-sm:   0.875rem;
+$font-size-base: 1rem;
+$font-size-md:   1.125rem;
+$font-size-lg:   1.25rem;
+$font-size-xl:   1.5rem;
+$font-size-2xl:  1.75rem;
+$font-size-3xl:  2rem;
+
+// Arabic text sizes
+$font-size-arabic-sm:   1.5rem;
+$font-size-arabic-base: 1.75rem;
+$font-size-arabic-lg:   2.125rem;
+$font-size-arabic-xl:   2.5rem;
+
+$line-height-tight:   1.25;
+$line-height-normal:  1.5;
+$line-height-relaxed: 1.75;
+$line-height-arabic:  2.0;
+
+// --- Spacing ---
+$space-1:  0.25rem;
+$space-2:  0.5rem;
+$space-3:  0.75rem;
+$space-4:  1rem;
+$space-5:  1.25rem;
+$space-6:  1.5rem;
+$space-8:  2rem;
+$space-10: 2.5rem;
+$space-12: 3rem;
+$space-16: 4rem;
+
+// --- Border Radius ---
+$radius-sm:   0.375rem;
+$radius-md:   0.5rem;
+$radius-lg:   0.75rem;
+$radius-xl:   1rem;
+$radius-full: 9999px;
+
+// --- Shadows (CSS Custom Properties) ---
+$shadow-sm:   var(--shadow-sm);
+$shadow-md:   var(--shadow-md);
+$shadow-lg:   var(--shadow-lg);
+$shadow-card: var(--shadow-card);
+
+// --- Layout ---
+$bottom-nav-height: 3.5rem;
+$header-height:     3.5rem;
+$mini-player-height: 3.5rem;
+$max-content-width:  480px;
+$safe-area-bottom:   env(safe-area-inset-bottom, 0px);
+
+// --- Transitions ---
+$transition-fast:   150ms ease;
+$transition-normal: 250ms ease;
+$transition-slow:   350ms ease;
+
+// --- Z-index ---
+$z-header:      100;
+$z-mini-player: 90;
+$z-bottom-nav:  100;
+$z-overlay:     200;
+$z-modal:       300;
+$z-toast:       400;

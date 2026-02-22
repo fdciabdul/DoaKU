@@ -1,0 +1,53 @@
+@use 'variables' as *;
+
+// ===================================
+// MIXINS - Ruqyah Mandiri
+// ===================================
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin text-ellipsis {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin safe-area-bottom($extra: 0px) {
+  padding-bottom: calc(#{$extra} + env(safe-area-inset-bottom, 0px));
+}
+
+@mixin card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+@mixin touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@mixin arabic-text {
+  font-family: $font-family-arabic;
+  direction: rtl;
+  text-align: right;
+  line-height: $line-height-arabic;
+  font-feature-settings: 'liga' 1, 'calt' 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}

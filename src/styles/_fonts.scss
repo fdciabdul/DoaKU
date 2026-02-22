@@ -1,0 +1,36 @@
+// Google Fonts loaded via <link> in index.html
+// Fonts: Scheherazade New (Arabic/Quran), Amiri (Arabic fallback), Inter (Latin)
+// Cached by service worker with CacheFirst strategy
+
+// Fallback font-face if Google Fonts unavailable
+@font-face {
+  font-family: 'Scheherazade New';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Scheherazade New'), local('Scheherazade New Regular');
+}
+
+@font-face {
+  font-family: 'Scheherazade New';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Scheherazade New Bold');
+}
+
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Amiri'), local('Amiri-Regular');
+}
+
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Amiri Bold'), local('Amiri-Bold');
+}

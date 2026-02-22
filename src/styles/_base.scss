@@ -1,0 +1,80 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: $font-family-latin;
+  font-size: $font-size-base;
+  line-height: $line-height-normal;
+  color: $color-text-primary;
+  background-color: $color-bg-primary;
+  overscroll-behavior: contain;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: $max-content-width;
+  margin: 0 auto;
+  position: relative;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: $line-height-tight;
+  color: $color-text-primary;
+}
+
+h1 { font-size: $font-size-2xl; }
+h2 { font-size: $font-size-xl; }
+h3 { font-size: $font-size-lg; }
+
+p {
+  line-height: $line-height-relaxed;
+  color: $color-text-secondary;
+}
+
+.arabic-text {
+  @include arabic-text;
+  font-size: $font-size-arabic-base;
+  color: $color-text-arabic;
+  word-spacing: 0.15em;
+
+  &--sm { font-size: $font-size-arabic-sm; }
+  &--lg { font-size: $font-size-arabic-lg; }
+  &--xl { font-size: $font-size-arabic-xl; }
+}
+
+.bismillah {
+  @include arabic-text;
+  text-align: center;
+  font-size: $font-size-arabic-lg;
+  color: $color-primary-700;
+  padding: $space-4 0;
+}
+
+// Tajweed color coding (Indonesian mushaf standard)
+.tajweed-text {
+  .tj-ghunnah  { color: #169777; } // Ghunnah / Idgham bi Ghunnah — teal green
+  .tj-idgham   { color: #9B59B6; } // Idgham — purple
+  .tj-ikhfa    { color: #D4770B; } // Ikhfa — orange
+  .tj-iqlab    { color: #26A17B; } // Iqlab — green
+  .tj-qalqalah { color: #DD0008; } // Qalqalah — red
+  .tj-madd     { color: #4169E1; } // Madd (all types) — blue
+  .tj-silent   { color: #AAAAAA; } // Hamzat Wasl / Silent — grey
+}
+
+[data-theme="dark"] .tajweed-text {
+  .tj-ghunnah  { color: #2ECC71; }
+  .tj-idgham   { color: #C39BD3; }
+  .tj-ikhfa    { color: #F0A948; }
+  .tj-iqlab    { color: #48D1A5; }
+  .tj-qalqalah { color: #FF6B6B; }
+  .tj-madd     { color: #6C9EFF; }
+  .tj-silent   { color: #777777; }
+}

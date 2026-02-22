@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "DoaKu",
+    "tagline": "Self-Healing with the Quran"
+  },
+  "nav": {
+    "home": "Home",
+    "ruqyah": "Ruqyah",
+    "procedure": "Guide",
+    "bookmarks": "Saved",
+    "settings": "Settings"
+  },
+  "home": {
+    "greeting": {
+      "morning": "Good Morning",
+      "afternoon": "Good Afternoon",
+      "evening": "Good Evening",
+      "night": "Good Night"
+    },
+    "quickStart": "Start Ruqyah",
+    "todayProgress": "Today's Progress",
+    "ayahsRead": "{count} ayahs read",
+    "totalRepeats": "{count} total repeats",
+    "completed": "Completed!",
+    "streak": "{count} day streak"
+  },
+  "ruqyah": {
+    "title": "Ruqyah Ayahs",
+    "primary": "Primary Recitation",
+    "additional": "Additional Recitation",
+    "playAll": "Play All",
+    "readCount": "Read {count}x",
+    "ayah": "Ayah"
+  },
+  "procedure": {
+    "title": "How to Perform Self-Ruqyah",
+    "subtitle": "Step-by-step guide for self-ruqyah",
+    "step": "Step {n}",
+    "painNote": "If you have a body part that hurts:",
+    "painDua": "Place your right hand on the painful area and recite:",
+    "bismillah3x": "\"Bismillah\" (3x)",
+    "painDuaText": "\"A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru\" (7x)",
+    "steps": {
+      "wudhu": {
+        "title": "Perform Wudhu",
+        "desc": "Perform ablution to be in a state of ritual purity"
+      },
+      "sit": {
+        "title": "Sit Calmly",
+        "desc": "Sit calmly, preferably facing the Qibla"
+      },
+      "istighfar": {
+        "title": "Recite Istighfar & Ta'awudz",
+        "desc": "Recite istighfar and ta'awudz as an opening"
+      },
+      "read": {
+        "title": "Recite Ruqyah Ayahs",
+        "desc": "Recite the ruqyah ayahs, at least 1-3 times"
+      },
+      "blow": {
+        "title": "Blow Gently",
+        "desc": "Blow gently into both palms"
+      },
+      "wipe": {
+        "title": "Wipe Over Body",
+        "desc": "Wipe over entire body, from head to face to feet"
+      },
+      "repeat": {
+        "title": "Repeat 3 Times",
+        "desc": "Repeat the entire process 3 times"
+      }
+    }
+  },
+  "audio": {
+    "play": "Play",
+    "pause": "Pause",
+    "stop": "Stop",
+    "loading": "Loading audio...",
+    "reciter": "Reciter",
+    "nowPlaying": "Now playing"
+  },
+  "bookmarks": {
+    "title": "Saved Ayahs",
+    "empty": "No saved ayahs yet",
+    "emptyDesc": "Tap the bookmark icon on an ayah to save it"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "reciter": "Select Reciter",
+    "showTranslation": "Show Translation",
+    "fontSize": "Arabic Font Size",
+    "fontSizes": {
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large"
+    },
+    "theme": "Theme",
+    "themes": {
+      "auto": "Auto",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "notification": "Daily Reminder",
+    "reminderTime": "Reminder Time",
+    "offline": "Offline Mode",
+    "downloadData": "Download Data for Offline",
+    "downloading": "Downloading...",
+    "downloaded": "Data saved",
+    "clearCache": "Clear Offline Data",
+    "resetProgress": "Reset Daily Progress",
+    "resetProgressDesc": "Clear all progress and repeat count data",
+    "resetProgressConfirm": "Are you sure you want to reset all progress?",
+    "clearAllData": "Clear All Data",
+    "clearAllDataDesc": "Remove bookmarks, progress, settings, and cache",
+    "clearAllDataConfirm": "Are you sure? The app will return to default settings.",
+    "dataCleared": "All data cleared successfully",
+    "progressReset": "Progress reset successfully",
+    "about": "About",
+    "version": "Version"
+  },
+  "common": {
+    "offline": "You are offline",
+    "retry": "Retry",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "back": "Back"
+  }
+}

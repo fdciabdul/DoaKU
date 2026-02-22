@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "DoaKu",
+    "tagline": "Doa, Ruqyah & Al-Quran"
+  },
+  "nav": {
+    "home": "Beranda",
+    "ruqyah": "Ruqyah",
+    "procedure": "Tata Cara",
+    "bookmarks": "Tersimpan",
+    "settings": "Pengaturan"
+  },
+  "home": {
+    "greeting": {
+      "morning": "Selamat Pagi",
+      "afternoon": "Selamat Siang",
+      "evening": "Selamat Sore",
+      "night": "Selamat Malam"
+    },
+    "quickStart": "Mulai Ruqyah",
+    "todayProgress": "Progress Hari Ini",
+    "ayahsRead": "{count} ayat telah dibaca",
+    "totalRepeats": "{count} kali pengulangan",
+    "completed": "Selesai!",
+    "streak": "{count} hari berturut-turut"
+  },
+  "ruqyah": {
+    "title": "Ayat Ruqyah",
+    "primary": "Bacaan Utama",
+    "additional": "Bacaan Tambahan",
+    "playAll": "Putar Semua",
+    "readCount": "Dibaca {count}x",
+    "ayah": "Ayat"
+  },
+  "procedure": {
+    "title": "Tata Cara Ruqyah Mandiri",
+    "subtitle": "Langkah-langkah melakukan ruqyah mandiri",
+    "step": "Langkah {n}",
+    "painNote": "Jika ada bagian tubuh yang sakit:",
+    "painDua": "Letakkan tangan kanan di bagian yang sakit, baca:",
+    "bismillah3x": "\"Bismillah\" (3x)",
+    "painDuaText": "\"A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadziru\" (7x)",
+    "steps": {
+      "wudhu": {
+        "title": "Berwudhu",
+        "desc": "Berwudhu dulu supaya dalam keadaan suci"
+      },
+      "sit": {
+        "title": "Duduk Tenang",
+        "desc": "Duduk dengan tenang, kalau bisa menghadap kiblat"
+      },
+      "istighfar": {
+        "title": "Baca Istighfar & Ta'awudz",
+        "desc": "Baca istighfar dan ta'awudz sebagai pembuka"
+      },
+      "read": {
+        "title": "Baca Ayat Ruqyah",
+        "desc": "Baca ayat-ayat ruqyah, minimal 1-3 kali"
+      },
+      "blow": {
+        "title": "Tiup Perlahan",
+        "desc": "Tiup perlahan ke kedua telapak tangan"
+      },
+      "wipe": {
+        "title": "Usapkan ke Tubuh",
+        "desc": "Usapkan ke seluruh tubuh, mulai dari kepala, wajah, sampai kaki"
+      },
+      "repeat": {
+        "title": "Ulangi 3 Kali",
+        "desc": "Ulangi seluruh proses sebanyak 3 kali"
+      }
+    }
+  },
+  "audio": {
+    "play": "Putar",
+    "pause": "Jeda",
+    "stop": "Berhenti",
+    "loading": "Memuat audio...",
+    "reciter": "Qari",
+    "nowPlaying": "Sedang diputar"
+  },
+  "bookmarks": {
+    "title": "Ayat Tersimpan",
+    "empty": "Belum ada ayat yang disimpan",
+    "emptyDesc": "Ketuk ikon bookmark pada ayat untuk menyimpannya"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "language": "Bahasa",
+    "reciter": "Pilih Qari",
+    "showTranslation": "Tampilkan Terjemahan",
+    "fontSize": "Ukuran Font Arab",
+    "fontSizes": {
+      "small": "Kecil",
+      "medium": "Sedang",
+      "large": "Besar"
+    },
+    "theme": "Tema",
+    "themes": {
+      "auto": "Otomatis",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "notification": "Pengingat Harian",
+    "reminderTime": "Waktu Pengingat",
+    "offline": "Mode Offline",
+    "downloadData": "Unduh Data untuk Offline",
+    "downloading": "Mengunduh...",
+    "downloaded": "Data sudah tersimpan",
+    "clearCache": "Hapus Data Offline",
+    "resetProgress": "Reset Progress Harian",
+    "resetProgressDesc": "Hapus semua data progress dan pengulangan",
+    "resetProgressConfirm": "Yakin reset semua progress?",
+    "clearAllData": "Hapus Semua Data",
+    "clearAllDataDesc": "Hapus bookmark, progress, pengaturan, dan cache",
+    "clearAllDataConfirm": "Yakin hapus semua data? Aplikasi akan kembali ke pengaturan awal.",
+    "dataCleared": "Semua data berhasil dihapus",
+    "progressReset": "Progress berhasil direset",
+    "about": "Tentang Aplikasi",
+    "version": "Versi"
+  },
+  "common": {
+    "offline": "Anda sedang offline",
+    "retry": "Coba Lagi",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "close": "Tutup",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "back": "Kembali"
+  }
+}
